@@ -1,0 +1,13 @@
+dispositivo,categoria,ingresos_totales,num_pedidos,ticket_promedio
+Desktop,Low-Carb,28650.39,1619,17.70
+Desktop,"Protein Bars",16405.40,1633,10.05
+Desktop,Superfoods,41215.52,1580,26.09
+Desktop,"Vegan Snacks",17941.43,1543,11.63
+Mobile,Low-Carb,58193.44,3261,17.85
+Mobile,"Protein Bars",33076.38,3318,9.97
+Mobile,Superfoods,87868.19,3346,26.26
+Mobile,"Vegan Snacks",39911.44,3379,11.81
+Tablet,Low-Carb,4202.85,235,17.88
+Tablet,"Protein Bars",2432.41,237,10.26
+Tablet,Superfoods,6679.40,251,26.61
+Tablet,"Vegan Snacks",2672.71,242,11.04

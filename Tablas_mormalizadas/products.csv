@@ -1,0 +1,13 @@
+product_id,product_name,product_category,price
+1,"Barrita Energética","Protein Bars",2.41
+2,"Proteína Vegana","Protein Bars",4.31
+3,"Barrita Keto","Protein Bars",3.42
+4,"Galletas de Quinoa","Vegan Snacks",4.63
+5,"Chips de Kale","Vegan Snacks",2.69
+6,"Frutos Secos","Vegan Snacks",4.66
+7,Spirulina,Superfoods,11.10
+8,Chía,Superfoods,7.21
+9,"Quinoa Orgánica",Superfoods,8.55
+10,"Pan Keto",Low-Carb,7.86
+11,"Pasta de Konjac",Low-Carb,5.05
+12,"Dulces Sin Azúcar",Low-Carb,5.36
