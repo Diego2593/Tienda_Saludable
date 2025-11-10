@@ -21,4 +21,4 @@
 ---
 
 👤 **Autor:** Diego Alexis Mosquera Mora  
-[LinkedIn](www.linkedin.com/in/diego-mosquera-mora) | [Portafolio Notion]([https://tuenlace.com](https://www.notion.so/Hola-2157f2063b2880cdb922d214a2a83309?source=copy_link))
+[LinkedIn](www.linkedin.com/in/diego-mosquera-mora) | [Portafolio Notion]([https://tuenlace.com](https://www.notion.so/Hola-2157f2063b2880cdb922d214a2a83309?source=copy_link))https://www.notion.so/Hola-2157f2063b2880cdb922d214a2a83309?source=copy_link
